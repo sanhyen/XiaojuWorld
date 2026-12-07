@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "y_veranda": 3.7,
+  "y_hall": 3.6,
+  "y_bridge_east": 3.742,
+  "y_vehicle_pad": 3.67,
+  "y_trench_south": 3.61,
+  "portico": {
+    "min_x": 266.8,
+    "max_x": 293.8,
+    "min_z": 241.5,
+    "max_z": 248.8,
+    "y": 3.7
+  },
+  "threshold": {
+    "min_x": 276.6,
+    "max_x": 283.4,
+    "min_z": 241.5,
+    "max_z": 243.5,
+    "y_north": 3.6,
+    "y_south": 3.7
+  },
+  "spawn_clear": {
+    "center": [289.0, 3.7, 248.0],
+    "radius": 3.5,
+    "lane_x_min": 287.5,
+    "lane_x_max": 289.1,
+    "lane_z_min": 247.5,
+    "lane_z_max": 255.8
+  },
+  "canal_bridge": {
+    "min_x": 258.5,
+    "max_x": 279.1,
+    "min_z": 248.4,
+    "max_z": 254.6,
+    "target_y": 3.77,
+    "target_y_west": 3.802,
+    "target_y_east": 3.748,
+    "preserve_colliders": ["@StaticBody3D@950", "@StaticBody3D@9488"]
+  },
+  "bridge_sill": {
+    "min_x": 278.7,
+    "max_x": 280.4,
+    "min_z": 248.55,
+    "max_z": 254.4,
+    "y_west": 3.742,
+    "y_east_north": 3.7,
+    "y_east_south": 3.64
+  },
+  "north_seam_fill": {
+    "min_x": 267.5,
+    "max_x": 278.8,
+    "min_z": 248.2,
+    "max_z": 249.1,
+    "y_north": 3.7,
+    "y_south": 3.742
+  },
+  "forecourt": {
+    "min_x": 278.6,
+    "max_x": 294.8,
+    "min_z": 248.8,
+    "max_z": 255.6,
+    "stitch_roads": ["coast_west", "coast_east"]
+  },
+  "east_trench_deck": {
+    "min_x": 293.3,
+    "max_x": 302.5,
+    "min_z": 236.5,
+    "max_z": 252.2,
+    "y_west": 3.7,
+    "y_vehicle_pad": 3.67,
+    "y_south": 3.61,
+    "seals_pit": "@StaticBody3D@17559"
+  },
+  "b01_vehicle_pad": {
+    "min_x": 294.75,
+    "max_x": 305.6,
+    "min_z": 243.45,
+    "max_z": 248.3,
+    "y": 3.67
+  },
+  "z01_podium": {
+    "center": [294.5, 3.61, 252.0],
+    "size": [1.4, 1.4],
+    "trigger": [294.5, 3.584, 253.2]
+  },
+  "rd_tour_town": {
+    "stela_pos": [284.0, 3.695, 250.3],
+    "trigger": [284.0, 3.541, 253.3]
+  },
+  "apron_bounds": {
+    "min": [266.0, 2.6, 226.0],
+    "max": [305.8, 6.8, 256.5]
+  },
+  "terrain_cut": {
+    "min_x": 266.5,
+    "max_x": 302.5,
+    "min_z": 241.0,
+    "max_z": 255.8,
+    "bridge_keep_max_x": 279.1,
+    "bridge_keep_min_z": 248.55,
+    "depress_offset": -0.12,
+    "threshold_offset": -0.04
+  }
+}

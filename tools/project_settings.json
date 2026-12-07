@@ -1,0 +1,23 @@
+{
+ "application/config/name": "小鞠世界 · 海风与星光",
+ "application/config/description": "非官方同人探索乐园 · 皇家精工 0.16.0",
+ "application/config/version": "0.16.0",
+ "application/run/main_scene": "res://scenes/world/main.tscn",
+ "application/config/features": [
+  "4.7\u0000",
+  "Mobile\u0000"
+ ],
+ "display/window/size/viewport_width": 1920,
+ "display/window/size/viewport_height": 1080,
+ "display/window/size/window_width_override": 1280,
+ "display/window/size/window_height_override": 720,
+ "display/window/stretch/mode": "canvas_items",
+ "rendering/renderer/rendering_method": "mobile",
+ "rendering/anti_aliasing/quality/msaa_3d": 2,
+ "rendering/environment/defaults/default_clear_color": [
+  0.6499999761581421,
+  0.7900000214576721,
+  0.8299999833106995,
+  1.0
+ ]
+}

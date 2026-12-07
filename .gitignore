@@ -1,0 +1,31 @@
+# Godot local cache & runtime profiles
+project/.godot/
+project/Godot/
+project/probe/
+*.tmp
+*.bak
+!project/_project.binary.bak
+
+# Personal media & player saves
+UserMedia/
+userdata/
+save/
+first_import_0170.json
+testprofile*/
+
+# Oversized assets fetched via scripts/fetch_assets.ps1
+project/assets/materials/terrain_field110.bin
+project/assets/media/
+*.ogv
+*.pck
+*.exe
+*.zip
+*.7z
+
+# Python & OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+tools/blender_portable/

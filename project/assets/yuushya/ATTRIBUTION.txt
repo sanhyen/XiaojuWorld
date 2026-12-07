@@ -1,0 +1,7 @@
+Yuushya Townscape Assets Attribution (CC BY-NC-SA 4.0)
+Source: https://gitee.com/yuushyatownscape/yuushya-townscape
+Website: https://yuushya.com/t/
+Authors: GeometryCoco & Yuushya Townscape Contributors
+License: CC BY-NC-SA 4.0 (NonCommercial - ShareAlike)
+Included textures and converted 3D prop meshes under assets/yuushya/ are
+licensed under CC BY-NC-SA 4.0 for non-commercial free use in XiaojuWorld.

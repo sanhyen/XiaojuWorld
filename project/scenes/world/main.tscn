@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/renewal/renewal_layer.gd" id="2_renewal"]
+
+[node name="XiaojuWorld" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="RenewalLayer" type="Node" parent="."]
+script = ExtResource("2_renewal")

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "description": "Issue 2 unified palette rebalance config for Issue 2 shaders/mc_tex and optional consumption by batch3/batch4.",
+  "global": {
+    "tonemap_mode": "aces_filmic",
+    "tonemap_exposure": 1.00,
+    "tonemap_white": 5.5
+  },
+  "architecture": {
+    "tint_saturation_scale": 0.96,
+    "tint_value_scale": 1.02,
+    "max_saturation": 0.76,
+    "shader_albedo_saturation": 1.02,
+    "shader_albedo_gain": 1.02
+  },
+  "foliage": {
+    "tint_saturation_scale": 1.04,
+    "tint_value_scale": 1.04,
+    "max_saturation": 0.82,
+    "vcol_gain_scale": 1.04,
+    "crown_lift_scale": 1.05,
+    "shader_albedo_saturation": 1.08,
+    "shader_albedo_gain": 1.04
+  },
+  "petals": {
+    "tint_saturation_scale": 1.08,
+    "tint_value_scale": 1.05,
+    "max_saturation": 0.84
+  },
+  "terrain": {
+    "grass_tint_low": [0.20, 0.46, 0.16],
+    "grass_tint_high": [0.38, 0.62, 0.22],
+    "grass_slope_tint": [0.29, 0.49, 0.19],
+    "dirt_tint": [0.62, 0.52, 0.40],
+    "stone_tint": [0.66, 0.68, 0.70],
+    "biome_grass_tint": [0.34, 0.58, 0.22]
+  },
+  "water": {
+    "ocean_shallow_linear": [0.055, 0.415, 0.455],
+    "ocean_deep_linear": [0.015, 0.135, 0.305],
+    "nearshore_surf_shallow_linear": [0.062, 0.425, 0.465],
+    "nearshore_surf_deep_linear": [0.020, 0.155, 0.315],
+    "river_shallow_linear": [0.068, 0.390, 0.420],
+    "river_deep_linear": [0.026, 0.175, 0.280],
+    "pool_water_tint_srgb": [0.18, 0.54, 0.58]
+  },
+  "atmosphere": {
+    "day": {
+      "sky_top_linear": [0.042, 0.215, 0.660],
+      "sky_horizon_linear": [0.420, 0.680, 0.880],
+      "horizon_srgb": [0.60, 0.80, 0.94],
+      "ambient_srgb": [0.58, 0.74, 0.90],
+      "ambient_energy": 0.52,
+      "fog_begin": 165.0,
+      "fog_end": 1320.0,
+      "fog_sky_affect": 0.18
+    },
+    "sunset": {
+      "sky_top_linear": [0.055, 0.095, 0.320],
+      "sky_horizon_linear": [0.950, 0.420, 0.160],
+      "horizon_srgb": [0.95, 0.62, 0.42],
+      "ambient_srgb": [0.72, 0.54, 0.58],
+      "ambient_energy": 0.54,
+      "fog_begin": 145.0,
+      "fog_end": 1150.0,
+      "fog_sky_affect": 0.24
+    },
+    "night": {
+      "sky_top_linear": [0.006, 0.014, 0.048],
+      "sky_horizon_linear": [0.018, 0.036, 0.090],
+      "horizon_srgb": [0.11, 0.18, 0.34],
+      "ambient_srgb": [0.18, 0.26, 0.44],
+      "ambient_energy": 0.42,
+      "fog_begin": 135.0,
+      "fog_end": 1050.0,
+      "fog_sky_affect": 0.20
+    },
+    "rain": {
+      "sky_top_linear": [0.165, 0.210, 0.265],
+      "sky_horizon_linear": [0.320, 0.375, 0.440],
+      "horizon_srgb": [0.58, 0.64, 0.70],
+      "ambient_srgb": [0.48, 0.54, 0.60],
+      "ambient_energy": 0.54,
+      "fog_begin": 52.0,
+      "fog_end": 420.0,
+      "fog_sky_affect": 0.58
+    }
+  }
+}
