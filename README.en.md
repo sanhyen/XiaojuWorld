@@ -3,7 +3,8 @@
 <h1>🌊 XiaojuWorld · Sea Breeze & Starlight (0170 Royal Edition · v28)</h1>
 
 <p>
-  <b>A Cozy, Zero-Pressure Open-World Bay Resort, Waterfront Ancient Bazaar & Sky-Island Archipelago — Refactored into 100% Readable GDScript (<code>0 .gdc</code>) on Godot 4.7.2 (Forward Mobile + D3D12)</b>
+  <b>Play Out-of-the-Box on Windows — No Godot Editor or Dev Environment Required</b><br>
+  <sub>Twin Resort Islands · 200,000 m² Coastal Theme Park · Waterfront Ancient Bazaar · Fairy Mountain & Sky Archipelago · 100% Readable GDScript (<code>0 .gdc</code>)</sub>
 </p>
 
 <p>
@@ -11,15 +12,17 @@
 </p>
 
 <p>
-  <a href="#-quick-start--downloads">Download & Play</a> ·
-  <a href="#-six-seamless-world-sectors--166-landmarks">World Panorama</a> ·
-  <a href="#-gameplay--interactive-systems">Gameplay</a> ·
-  <a href="#-architecture--verified-benchmarks">Architecture & Benchmarks</a> ·
-  <a href="docs/BUILD.md">Build from Source</a>
+  <a href="#-no-godot-needed-quick-start--downloads"><b>🎮 Download & Play</b></a> ·
+  <a href="#-six-seamless-world-sectors--166-landmarks">🗺️ World Panorama</a> ·
+  <a href="#-complete-gameplay--systems-guide">🎯 Full Gameplay Guide</a> ·
+  <a href="#-controls--hotkeys">⌨️ Controls</a> ·
+  <a href="#-architecture--verified-benchmarks">⚙️ Architecture & Benchmarks</a> ·
+  <a href="docs/BUILD.md">🛠️ Build from Source</a>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Godot-4.7.2--stable-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot 4.7.2">
+  <img src="https://img.shields.io/badge/No%20Godot%20Needed-Direct%20Play%20(Win10%2F11)-2A9D8F?style=flat-square" alt="No Godot Needed">
   <img src="https://img.shields.io/badge/Renderer-Forward%20Mobile%20%2B%20D3D12-1B4965?style=flat-square" alt="D3D12 Forward Mobile">
   <img src="https://img.shields.io/badge/GDScript-154%20Scripts%20%C2%B7%200%20.gdc-2A9D8F?style=flat-square" alt="Pure GDScript">
   <img src="https://img.shields.io/badge/Release-v28%20(Bazaar%20V8)-C9973B?style=flat-square" alt="Release v28">
@@ -37,6 +40,30 @@
 <p><sub>▲ Live D3D12 captures (1600×900, 2x MSAA) that automatically adapt between sunlit bay views and aurora night skies based on your GitHub theme</sub></p>
 
 </div>
+
+---
+
+## 🎮 No Godot Needed: Download & Play Directly!
+
+> [!IMPORTANT]
+> **Do you need Godot, Git, Python, or C++ runtimes installed to play? NO!**
+>
+> * **❌ Do NOT download via the green `<> Code → Download ZIP` button** if you just want to play — that archive only contains source code without the game executable.
+> * **✅ Download from `Releases` on the right (or the direct links below)**: both the Installer and Portable `.zip` bundle the self-contained **Godot 4.7.2 Windows runtime + full 3D world + all 12 built-in `.ogv` audiovisual showcases** with zero external DLL dependencies (`Windows 10/11 x64` with DirectX 12).
+
+| Package | Audience | Experience | Download |
+| :--- | :--- | :--- | :--- |
+| **💿 Windows One-Click Installer** | **All Players (Recommended)** | Bilingual wizard (简体中文 / English), no Admin required (`%LOCALAPPDATA%\Programs\XiaojuWorld`), Desktop shortcut, clean uninstaller, full `v28` world | `1,157.65 MiB`<br>[**Download Setup.exe**](https://github.com/sanhyen/XiaojuWorld/releases/download/v28/XiaojuWorld-v28-Setup.exe) |
+| **📦 Portable Win64 Archive** | Zero-Install / USB Players | Extract anywhere and double-click **`XiaojuWorld.exe`** to play (`override.cfg` auto-locks `Forward Mobile + D3D12`, `1600×900`) | `1,364.84 MiB`<br>[**Download Portable.zip**](https://github.com/sanhyen/XiaojuWorld/releases/download/v28/XiaojuWorld-v28-Portable-win64.zip) |
+| **🛠️ Developer Asset Pack** | Source Modders Only | Heavy binaries outside Git (`terrain_field110.bin`, `assets/media/`, `.godot/`, 178 files), fetched automatically by `scripts/fetch_assets.ps1` | `947.19 MiB`<br>[**View Release v28**](https://github.com/sanhyen/XiaojuWorld/releases/tag/v28) |
+
+> [!TIP]
+> **Windows SmartScreen Note & Integrity Verification**
+> * Because this open-source release is unsigned, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway** and verify against [`SHA256SUMS.txt`](https://github.com/sanhyen/XiaojuWorld/releases/download/v28/SHA256SUMS.txt):
+>   ```powershell
+>   Get-FileHash .\XiaojuWorld-v28-Setup.exe -Algorithm SHA256
+>   # Expected: 7DE0C3ACF0F5F85D9942ED212951CB7673F8612592984F3858F20D2756DC22DC
+>   ```
 
 ---
 
@@ -61,35 +88,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 🏮 Project Craftsmanship & Open-Source Ethos
-
-**XiaojuWorld (0170 Royal Edition)** began as a large fan-made open-world sandbox packed with compiled `.gdc` bytecode and unorganized scene chunks. Across the `v25 → v28` architectural overhaul, we achieved three goals without sacrificing a single landmark or experience:
-
-1. **100% Pure Readable GDScript (`0 .gdc`, `0 .gd.remap`)**: Every sector streamer, physics/passability fix, dialogue journal, interactive atlas, ride controller, and bazaar simulation was rewritten into **154 clean source scripts** and **232 native `.scn` scenes**.
-2. **Full World Preservation & Strict Privacy Separation**: Following the release standard *"zero removed world content, zero leaked personal data,"* the official playable builds preserve **all 6 seamless sectors, 166 Star Atlas landmarks, 60 Bazaar buildings, the 118 m Haien Castle, and all 12 built-in `.ogv` audiovisual showcases**, while completely stripping personal `UserMedia/` and local save directory `userdata/`.
-3. **~15× Faster Cold Start on Integrated GPUs**: With `WorldSectorStreamer` Tier 0 / Tier 1 sliced streaming and pre-baked binary caches, cold startup dropped from `77.56 s` (`v23`) to **`5.156 s` (`4.477 s` EXE smoke)**, maintaining a median **`17.26 ms` (~58 FPS)** at `1600×900` on Intel Arc 130V (`Forward Mobile + D3D12`).
-
----
-
-## 🚀 Quick Start & Downloads
-
-Casual players **do not need Godot, Git, or external runtimes**. Grab either Windows package from [**GitHub Releases (v28)**](https://github.com/sanhyen/XiaojuWorld/releases/tag/v28):
-
-| Artifact | Target Audience | Highlights | Size |
-| :--- | :--- | :--- | :--- |
-| **`XiaojuWorld-v28-Setup.exe`** | **All Windows Players (Recommended)** | One-click bilingual wizard (English / 简体中文), installs without Admin rights under `%LOCALAPPDATA%\Programs\XiaojuWorld`, creates Desktop shortcut, clean uninstaller, full `v28` experience | `1,157.65 MiB` |
-| **`XiaojuWorld-v28-Portable-win64.zip`** | Portable / Zero-Install Players | Extract and run `XiaojuWorld.exe` directly with `override.cfg` (`Forward Mobile + D3D12`, `1600×900`) and full `1,355.10 MiB` `XiaojuWorld.pck` | `1,364.84 MiB` |
-| **`XiaojuWorld-v28-DevAssets.zip`** | Source Developers Only | Heavy binary assets kept outside Git (`terrain_field110.bin`, `assets/media/`, `.godot/` cache — 178 files), fetched & verified via `scripts/fetch_assets.ps1` | `947.19 MiB` |
-
-> [!TIP]
-> **Windows SmartScreen Notice & Integrity Check**
-> - Because this is a non-commercial indie open-source release without a paid EV code-signing certificate, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway**, and verify checksums against [`SHA256SUMS.txt`](https://github.com/sanhyen/XiaojuWorld/releases/tag/v28):
->   ```powershell
->   Get-FileHash .\XiaojuWorld-v28-Setup.exe -Algorithm SHA256
->   ```
 
 ---
 
@@ -132,67 +130,74 @@ Casual players **do not need Godot, Git, or external runtimes**. Grab either Win
   </tr>
 </table>
 
-<details>
-<summary><b>📋 Expand: World Sector Coordinates & 7 Curated Atlas Tours</b></summary>
-
-| Sector | Highlights | Primary Traversal |
-| :--- | :--- | :--- |
-| **Mainland Bay & Town** | B01 arrival hall, B02–B06 themed showcases, 12 pocket parks, Ferris Wheel, 202 m Observatory | Walking (`WASD` + `Shift`), paved coastal roads |
-| **Coral Island & Forest Island** | 16 waterfront walkways, 3 enterable glass villas, bridges to Haien | Footbridges & free-docking harbor boats (`E`/`F`) |
-| **Haien Park (v15–v20)** | 5 auto-turnstile gates, 118 m Castle (6 floors incl. mirror maze & pipe organ), 7 rides, 15 NPCs | Grand avenue, 4-station monorail, south dock |
-| **Cangming Bazaar V8 (v21–v28)** | 120,700 m² bay market, Wangchao 3F opera tavern, lantern workshop, 9 named NPCs, hand lanterns | West/south archways, mount gate, canal barges |
-| **Cloud-Peak Fairy Park** | Pure landform design: upper/mid/lower travertine pools, 3 coastal headlands, 249 stepping stones | Twin sea bridges + `Shift` stair-climb assist |
-| **Sky Islands Archipelago** | Floating palace courtyard + moon torii + 12 satellite reefs | 5 ascent mechanics triggered across the map (`E` / `Y`) |
-
-</details>
-
 ---
 
-## 🎮 Gameplay & Interactive Systems
+## 🎯 Complete Gameplay & Systems Guide
+
+### 1. Interactive UI Suite: Star Atlas (`M`), Field Guide (`G`), & Travel Journal (`J`)
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/media/gameplay-atlas-map.webp" alt="Star Atlas Interactive World Map" width="100%">
-      <br><b>Dual-Theme Star Atlas (<code>M</code>) & Field Guide (<code>G</code>)</b><br>
-      <sub>Toggle hand-painted day/night charts, inspect all 166 landmarks & multi-floor blueprints, trace 3D golden A* waypoints, or fast-travel safely.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/media/gameplay-bazaar-story.webp" alt="Cangming Bazaar Story Dialogue" width="100%">
-      <br><b>Cangming Guild Quests & Traditional Mini-Games</b><br>
-      <sub>Follow six linked artisan tales, release lotus river lanterns, solve festive riddles, play pitch-pot, dine with NPCs, and sail cargo routes.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="docs/media/haien-fireworks-night.webp" alt="Haien Castle Fireworks" width="100%">
-      <br><b>118 m Six-Floor Castle & Tricolor Fireworks</b><br>
-      <sub>Explore crystal mirror mazes and tidal pipe organs, then cue custom multi-pattern fireworks from the castle deck or park plaza.</sub>
+      <br><b>Dual-Theme Star Atlas (<code>M</code>) & Multi-Floor Blueprints</b><br>
+      <sub>Switch day/night charts, marquee-zoom up to 14×, inspect 166 landmarks and multi-story building layouts (6F Haien Castle, 202m Observatory, Fairy Palace), trace 3D golden A* waypoints, or fast-travel safely.</sub>
     </td>
     <td width="50%" valign="top">
       <img src="docs/media/gameplay-guide-ui.webp" alt="Gameplay Guide UI" width="100%">
-      <br><b>Built-In Handbook (<code>G</code>) & Travel Journal (<code>J</code>)</b><br>
-      <sub>Open quick-start cards anytime, snap clean <code>P</code>-mode viewfinder photos, and review stamps and keepsake letters in your journal.</sub>
+      <br><b>Region-Aware Field Guide (<code>G</code>) & Live Recommendations</b><br>
+      <sub>Detects your current region to highlight nearby activities across 6 tabs (Quick Start, Four Zones, Land/Sea Rides, 5 Sky Ascents, Storyline, Photo Journal), switchable via keys <code>1–6</code>.</sub>
     </td>
   </tr>
 </table>
 
-<details>
-<summary><b>⌨️ Expand: Complete Controls & Hotkey Map</b></summary>
+### 2. Cozy Storyline, Dynamic Companions, & Viewfinder Photography (`P`)
+
+* **6 Dynamic Bay Companions**: Stationmaster **Lin Xi**, Stargazer **A Zhe**, Forest Keeper **Su He**, Architect **Hai Yin**, Mountain Apprentice **Qing Lan**, and Sky Pilot **Xing Yao** respond uniquely to the current weather (`sunny`, `sunset`, `night`, `rain`) AND how you arrived (`walk`, `bike`, `scooter`, `boat`, or which of the 5 sky ascents you took).
+* **5 Zero-Pressure Story Chapters & 5 Relaxed Postcard Deliveries**: No timers, no fail states — collect 3 star prisms at the Ferris Wheel, explore firefly woods, unlock 3 seals on Fairy Mountain, and trigger the Moon Island meteor & fireworks celebration while receiving illustrated reply postcards in your `J` Journal.
+* **Viewfinder Camera (`P`) & Lightbox Photo Album (`J`)**: Frame shots at 4 main story spots + **4 hidden camera spots** (Seafront Station, Firefly Observatory Cabin, Sea-Mirror Torii Gate, Whale-Summoning Bell Cliff), or snap free-roam landscapes saved as `.png` inside your permanent Journal album.
+
+### 3. Cangming Ancient Bazaar V8 & Haien Coastal Theme Park
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/media/gameplay-bazaar-story.webp" alt="Cangming Bazaar Story Dialogue" width="100%">
+      <br><b>Cangming Guild Quests, Nine NPCs & Traditional Night Fair</b><br>
+      <sub>Climb physical staircases inside 11 multi-floor waterfront halls (3F Wangchao Opera Tavern, Food Hall, Lantern Workshop, Bamboo Teahouse), solve 8 lantern riddles, play pitch-pot, launch lotus/sky lanterns, equip 6 handheld props (<code>X</code>), sail 4 cargo routes, and play pentatonic iron-flower shows.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/media/sector-star-wheel.webp" alt="Shanhai Star Wheel and Sunset Bay" width="100%">
+      <br><b>80 m Shanhai Star Wheel, 12 Boat Docks & Coastal Roaming</b><br>
+      <sub>Ride the 24-cabin Ferris Wheel, steer 12 harbor boats with free anchoring/swimming anywhere (<code>E/F</code>), explore 17 craft workshops & 12 `.ogv` exhibition halls, or climb the 202 m Observatory Tower to its 180 m glass lighthouse deck.</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="docs/media/haien-fireworks-night.webp" alt="Haien Castle Fireworks" width="100%">
+
+* **Haien Park Highlights**: 5 automated ticket gates (10 passport stamps), **118 m 6-floor Castle** (1F quest hub & coaster waterfall tunnel, 2F mirror maze & monorail hub, 3F 11-pipe organ & shell chimes, 4F sky tea garden, 5F tricolor fireworks console, 6F 118 m overlook), **7 unrestricted 360° rides** (1150 m over-sea coaster, flume, 4-station monorail, glass carousel, pirate ship, sky swing, drop tower), plus **34 m Crystal Aquarium Tunnel**, **Dome Planetarium**, and 2F glass-wall **Sea Lounge**.
+
+---
+
+## ⌨️ Controls & Hotkeys
+
+<details open>
+<summary><b>⌨️ Complete Keyboard & Mouse Controls</b></summary>
 
 | Key | Action |
 | :--- | :--- |
 | **`WASD` / Arrows** | Walk · Steer sword/glider · Pan 3D overhead camera & Star Atlas |
 | **`Shift`** | Sprint (`18.45 m/s`) · Stair-climb assist · Glider dive boost |
 | **`Space`** | Jump · Double-jump on Fairy Island · Photo shutter · Swim ascent |
-| **`E` / `Y`** | Talk to NPCs · Board rides/boats (`E`/`F` disembark anywhere) · Activate sky ascents |
-| **`M`** | Open the interactive Star Atlas map (day/night switch, marquee zoom, fast travel) |
+| **`E` / `Y`** | Talk to NPCs · Board rides/boats (`E`/`F` dock or disembark anywhere) · Activate sky ascents |
+| **`M`** | Open interactive Star Atlas map (day/night switch, marquee zoom, building blueprints, fast travel) |
 | **`G`** | Toggle the Gameplay Guide handbook |
 | **`J`** | Open the Travel Journal (stamps, photo lightbox album, letters, replays) |
 | **`P`** | Clean viewfinder photo mode |
-| **`V`** | 3D overhead camera / Ride first-third person toggle |
-| **`H` / `Esc`** | `H` toggle quest tracker · `Esc` close dialog / exit flight |
-| **`F6` / `B` / `Tab`** | `F6` cycle time & weather · `B` backpack & handhelds · `Tab` collection codex |
+| **`V` / `O` / `R`** | `V` 3D overhead camera / Ride 1st–3rd person · `O` follow isometric view · `R` recenter |
+| **`F6` / `B` / `Tab` / `X`** | `F6` cycle weather/time · `B` backpack & craft · `Tab` collection · `X` toggle handheld / boat seat |
+| **`H` / `F` / `Esc`** | `H` toggle quest tracker · `F` dock or unstuck rescue · `Esc` close dialog / exit flight |
 
 </details>
 
@@ -222,7 +227,7 @@ flowchart LR
 | **Walk Frame Time** | `56.80 ms` avg (`17.6 FPS`) | `30.70 ms` avg · `14.44 ms` med | **`17.26 ms` median (~`58 FPS`)** | **Smooth iGPU roaming** |
 | **Bazaar V8 Budget** | — | — | **`178` Draw Calls / `187,668` tris** | **60 shops · <=4 lights/bucket** |
 
-See [**docs/BUILD.md**](docs/BUILD.md) for step-by-step instructions to fetch `DevAssets`, open in Godot `4.7.2-stable`, build `XiaojuWorld.pck`, and run `tools/audit_pck_guard.py`.
+See [**docs/BUILD.md**](docs/BUILD.md) for instructions to fetch `DevAssets`, open in Godot `4.7.2-stable`, build `XiaojuWorld.pck`, and run `tools/audit_pck_guard.py`.
 
 ---
 
